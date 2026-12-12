@@ -1,0 +1,20 @@
+[submodule "Courses/External/ml_from_scratch"]
+	path = Courses/External/ml_from_scratch
+	url = https://github.com/upul/Machine-Learning-Algorithms-From-Scratch.git
+	ignore = dirty
+	shallow = true
+[submodule "Courses/External/ml_pytorch_sklearn"]
+	path = Courses/External/ml_pytorch_sklearn
+	url = https://github.com/rasbt/machine-learning-book.git
+	ignore = dirty
+	shallow = true
+[submodule "Courses/External/dive_into_deep_learning"]
+	path = Courses/External/dive_into_deep_learning
+	url = https://github.com/d2l-ai/d2l-en.git
+	ignore = dirty
+	shallow = true
+[submodule "Courses/External/mlops_made_with_ml"]
+	path = Courses/External/mlops_made_with_ml
+	url = https://github.com/GokuMohandas/Made-With-ML.git
+	ignore = dirty
+	shallow = true
